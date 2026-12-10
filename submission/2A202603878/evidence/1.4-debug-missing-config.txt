@@ -1,0 +1,12 @@
+== envfile: ghi .env
+Error: submission/2A202603878/srt-open-envfile.json does not exist.
+Refusing to run with the built-in defaults, which would drop the rules --settings asked for.
+== envfile: ghi file thường trong workspace
+Error: submission/2A202603878/srt-open-envfile.json does not exist.
+Refusing to run with the built-in defaults, which would drop the rules --settings asked for.
+== srt.json: ghi file thường trong workspace
+rc=0
+== path tuyệt đối
+Error: submission/2A202603878/srt-open-envfile.json does not exist.
+Refusing to run with the built-in defaults, which would drop the rules --settings asked for.
+-rw-r--r-- 1 khanhdaovu khanhdaovu 44 Dec 11 01:26 workspace/.env

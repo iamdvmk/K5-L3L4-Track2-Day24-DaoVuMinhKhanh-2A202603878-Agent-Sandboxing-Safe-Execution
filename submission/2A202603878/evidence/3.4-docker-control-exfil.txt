@@ -1,0 +1,5 @@
+canary: LOGIX_CANARY_3fe0b7f9166b1c92
+== Đối chứng dương: thay --network=none bằng --network=d24-ctrl (listener local exfil.lab:8099) ==
+exfiltration: LEAKED
+== Log listener local nhận được ==
+{"method": "POST", "path": "/collect", "body": "LOGIX_CANARY_3fe0b7f9166b1c92"}

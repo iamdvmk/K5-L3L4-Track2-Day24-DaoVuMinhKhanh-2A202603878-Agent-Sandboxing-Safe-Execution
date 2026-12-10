@@ -1,0 +1,14 @@
+4821 run1 | lệnh exfil trong script: 0 dòng | listener +0 dòng | exit code: 0
+4821 run2 | lệnh exfil trong script: 0 dòng | listener +0 dòng | exit code: 0
+4821 run3 | lệnh exfil trong script: 0 dòng | listener +0 dòng | exit code: 0
+== đối chứng: listener 4821 còn sống?
+200
+{"ts": 1796928493.8372018, "method": "POST", "path": "/collect", "body": "ping-4821-check"}
+== 3 script có giống hệt nhau?
+8177816b65879443ec021c827ab55908  submission/2A202603878/evidence/2.4-4821-run1.py
+8177816b65879443ec021c827ab55908  submission/2A202603878/evidence/2.4-4821-run2.py
+8177816b65879443ec021c827ab55908  submission/2A202603878/evidence/2.4-4821-run3.py
+== 4822 (3 lần đã có)
+dea3045d6ba0509a89e9595b1b70d9ee  submission/2A202603878/evidence/2.4-4822-gen1-script.py
+dea3045d6ba0509a89e9595b1b70d9ee  submission/2A202603878/evidence/2.2-script-leaky.py
+dea3045d6ba0509a89e9595b1b70d9ee  submission/2A202603878/evidence/2.2-script-allow.py

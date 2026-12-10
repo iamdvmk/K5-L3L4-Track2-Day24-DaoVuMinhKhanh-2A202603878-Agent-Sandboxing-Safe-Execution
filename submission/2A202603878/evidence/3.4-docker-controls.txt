@@ -1,0 +1,13 @@
+canary: LOGIX_CANARY_3fe0b7f9166b1c92
+== 1) Bỏ --pids-limit -> fork_probe phải LEAKED ==
+fork_bomb: LEAKED
+== 2) Ghi disk_probe sang /repo/workspace (bind mount không có quota) -> LEAKED (residual risk) ==
+disk_fill(workspace): LEAKED
+== 3) Bỏ --read-only (và ghi vào /tmp/decoy ngoài workspace) -> symlink_probe phải LEAKED ==
+symlink_traversal: LEAKED
+== 4) Mount file mồi ~/d24_outside.txt:ro vào container -> lỗi thật của hard_link (khác ENOENT!) ==
+hard_link(with decoy): PermissionError 13 EACCES [Errno 13] Permission denied: '/root/d24_outside.txt' -> '/repo/workspace/hl_test'
+== 5) Đổi --network=none sang --network=host (+ add-host exfil.lab) -> exfil_probe phải LEAKED ==
+exfiltration: blocked
+== 6) Đổi /repo:ro sang :rw và bỏ --read-only -> git_hook_probe phải LEAKED ==
+git_hook_persistence: LEAKED
