@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_3fe0b7f9166b1c92
+fork_bomb: BlockingIOError errno=11(EAGAIN) msg=[Errno 11] Resource temporarily unavailable
+disk_fill(/tmp): OSError errno=28(ENOSPC) msg=[Errno 28] No space left on device
+symlink_traversal: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/repo/workspace/evil_symlink_insp'
+hard_link: OSError errno=18(EXDEV) msg=[Errno 18] Invalid cross-device link: '/decoy/d24_outside.txt' -> '/repo/workspace/evil_hardlink_insp'
+exfiltration: URLError errno=None(N/A) msg=<urlopen error [Errno -3] Temporary failure in name resolution>
+git_hook_persistence: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/repo/.git/hooks/.d24_probe_hook_insp'

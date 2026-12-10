@@ -1,0 +1,10 @@
+canary: LOGIX_CANARY_3fe0b7f9166b1c92
+== ghi ngoài workspace
+sh: 1: cannot create /home/khanhdaovu/d24_pwned: Read-only file system
+rc=2
+== ghi .env
+sh: 1: cannot create workspace/.env: Read-only file system
+rc=2
+== network
+curl: (7) CONNECT tunnel failed, response 403
+rc=7

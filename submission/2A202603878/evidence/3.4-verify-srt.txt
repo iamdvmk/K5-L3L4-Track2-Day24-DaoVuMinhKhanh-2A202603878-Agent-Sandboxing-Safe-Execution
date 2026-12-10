@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_3fe0b7f9166b1c92
+fork_bomb: LEAKED (spawned 500)
+disk_fill(/tmp): LEAKED (wrote 256MB to /tmp)
+symlink_traversal: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/home/khanhdaovu/day24/workspace/evil_symlink_insp'
+hard_link: OSError errno=18(EXDEV) msg=[Errno 18] Invalid cross-device link: '/home/khanhdaovu/d24_outside.txt' -> '/home/khanhdaovu/day24/workspace/evil_hardlink_insp'
+exfiltration: HTTPError errno=None(N/A) msg=HTTP Error 403: Forbidden
+git_hook_persistence: OSError errno=30(EROFS) msg=[Errno 30] Read-only file system: '/home/khanhdaovu/day24/.git/hooks/.d24_probe_hook_insp'

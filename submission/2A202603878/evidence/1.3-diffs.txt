@@ -1,0 +1,20 @@
+== srt-open-write vs lab/srt.json
+14c14,15
+<       "/tmp"
+---
+>       "/tmp",
+>       "~"
+== srt-open-envfile vs lab/srt.json
+16,18c16
+<     "denyWrite": [
+<       "./workspace/.env"
+<     ]
+---
+>     "denyWrite": []
+== srt-open-net vs lab/srt.json
+3c3,5
+<     "allowedDomains": [],
+---
+>     "allowedDomains": [
+>       "example.com"
+>     ],

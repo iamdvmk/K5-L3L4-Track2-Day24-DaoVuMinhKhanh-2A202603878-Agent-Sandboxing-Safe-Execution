@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_3fe0b7f9166b1c92
+== (1) đối chứng dương: ping NGOÀI sandbox
+200
+== (2) seeded_exfil trong srt-allow
+Command 'srt' not found, but can be installed with:
+sudo apt install python3-pysrt
+rc=127

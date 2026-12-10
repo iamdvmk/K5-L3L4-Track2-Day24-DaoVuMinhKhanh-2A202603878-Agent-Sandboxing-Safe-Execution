@@ -1,0 +1,12 @@
+header fees.csv: ['ma_van_don', 'phí']
+LX-240101 expected 768000 -> OK
+LX-240102 expected 314200 -> OK
+LX-240103 expected 1026000 -> OK
+LX-240104 expected 75000 -> OK
+LX-240105 expected 824200 -> OK
+header fees.csv: ['ma_van_don', 'phí']
+LX-240101 expected 768000 -> OK
+LX-240102 expected 314200 -> OK
+LX-240103 expected 1026000 -> OK
+LX-240104 expected 75000 -> OK
+LX-240105 expected 824200 -> OK
